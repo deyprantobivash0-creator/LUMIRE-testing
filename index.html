@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE | Luxury Essentials</title>
+    <meta name="description" content="Discover luxury minimalist clothing essentials. Shop premium coats, bags, and modern fashion items.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">LUMIÈRE</a>
+            <nav class="nav-links">
+                <a href="#collections">Collections</a>
+                <a href="#new-arrivals">New Arrivals</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-icons">
+                <button aria-label="Search" class="icon-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+                </button>
+                <button aria-label="Cart" class="icon-btn cart-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5h.008v.008h-.008v-.008zm5.625 0h.008v.008h-.008v-.008z"/></svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in">
+        <div class="hero-image-container">
+            <img src="images/hero.png" alt="High fashion editorial model wearing beige minimalist clothing" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Elevate Your Everyday</h1>
+            <p class="hero-subtitle">Discover our new meticulously crafted essentials designed for the modern minimalist.</p>
+            <a href="#collections" class="btn btn-primary">Shop The Collection</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="new-arrivals" class="featured-section fade-in">
+        <div class="section-header">
+            <h2 class="section-title">New Arrivals</h2>
+            <a href="#" class="view-all">View All</a>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="images/product_coat.png" alt="Beige Wool Long Coat" class="product-image">
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Structured Wool Coat</h3>
+                    <p class="product-price">$850</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="images/product_bag.png" alt="Taupe Leather Handbag" class="product-image">
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">The Minimalist Tote</h3>
+                    <p class="product-price">$450</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section fade-in">
+        <div class="about-content">
+            <h2>Crafted with Intention</h2>
+            <p>At LUMIÈRE, we believe in the power of simplicity. Every piece in our collection is thoughtfully designed using premium, sustainable materials to ensure longevity and timeless elegance. We strip away the unnecessary, leaving only what is essential.</p>
+            <a href="#" class="btn btn-secondary">Our Story</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="logo">LUMIÈRE</span>
+                <p>Minimalist essentials for the modern wardrobe.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <a href="#">New Arrivals</a>
+                <a href="#">Coats & Jackets</a>
+                <a href="#">Bags & Accessories</a>
+                <a href="#">Knitwear</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Size Guide</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" aria-label="email" required>
+                    <button type="submit" aria-label="Subscribe">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LUMIÈRE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
